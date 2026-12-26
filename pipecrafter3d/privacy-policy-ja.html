@@ -13,6 +13,17 @@
     th{background:#f3f6fb}
     .lang{text-align:right;font-size:.9em}
     .dates{color:#555}
+    /* 長い語で表が画面より広がらないようにする */
+    @media(max-width:800px){
+      body{overflow-wrap:break-word}
+      th,td{min-width:4.9em;overflow-wrap:anywhere;line-break:strict;-webkit-hyphens:auto;hyphens:auto;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4;hyphenate-limit-chars:10 4 4}
+      h1,h2{-webkit-hyphens:auto;hyphens:auto;-webkit-hyphenate-limit-before:8;-webkit-hyphenate-limit-after:8;hyphenate-limit-chars:16 8 8}
+    }
+    @media(max-width:600px){
+      body{padding:12px}
+      table{font-size:.8em}
+      th,td{padding:6px 4px}
+    }
   </style>
 </head>
 <body>
