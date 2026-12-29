@@ -46,4 +46,4 @@ GitHub Pages で公開: `https://hlabsworks.github.io/legal/offlink/`
 
 ## 📬 お問い合わせ (Contact)
 
-ポリシーに関するお問い合わせは、[GitHub Issues](https://github.com/hlabsworks/legal/issues) または hlabsworks@gmail.com までお願いいたします。
+ポリシーに関するお問い合わせは、[GitHub Issues](https://github.com/hlabsworks/legal/issues) または info@hlabsworks.com までお願いいたします。
